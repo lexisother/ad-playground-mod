@@ -1,0 +1,36 @@
+{
+  "name": "playground",
+  "version": "1.0.0",
+  "description": "just toying :)",
+  "main": "dist/main.js",
+  "type": "module",
+  "scripts": {
+    "start": "project-selene-watch",
+    "build": "project-selene-build",
+    "watch": "project-selene-watch",
+    "copyassets": "project-selene-copy-assets",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "2767mr",
+  "license": "MIT",
+  "dependencies": {
+    "@project-selene/api": "link:..\\Project-Selene\\ProjectSelene.Modloader.API"
+  },
+  "devDependencies": {
+    "typescript": "~5.5.3"
+  },
+  "project-selene": {
+    "id": "dda5fb84-273c-4351-a20a-3ce2ccb04718",
+    "name": "Playground",
+    "patches": [
+      {
+        "type": "json",
+        "target": "terra/data/database/options.json"
+      },
+      {
+        "type": "json",
+        "target": "terra/data/lang/gui.json"
+      }
+    ]
+  }
+}

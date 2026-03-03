@@ -1,0 +1,15 @@
+[
+
+{"op":"replace","path":"/menu/sub/cook/sub/dish/sub/types/sub/descriptions/sub/COLD/entry/en_US","value":"Shows your current {c:3}palate level and experience{c} in the {c:3}Cold{c} category.\n\nWhen selecting a dish the potential Experience gained is shown in a brighter color. "},
+
+{"op":"replace","path":"/menu/sub/cook/sub/dish/sub/types/sub/descriptions/sub/BAKED/entry/en_US","value":"Shows your current {c:3}palate level and experience{c} in the {c:3}Baked{c} category.\n\nWhen selecting a dish the potential Experience gained is shown in a brighter color. "},
+
+{"op":"replace","path":"/menu/sub/cook/sub/dish/sub/types/sub/descriptions/sub/GRILLED/entry/en_US","value":"Shows your current {c:3}palate level and experience{c} in the {c:3}Grilled{c} category.\n\nWhen selecting a dish the potential Experience gained is shown in a brighter color. "},
+
+{"op":"replace","path":"/menu/sub/cook/sub/dish/sub/types/sub/descriptions/sub/COOKED/entry/en_US","value":"Shows your current {c:3}Palate Level and Experience{c} in the {c:3}Cooked{c} category.\n\nWhen selecting a dish the potential Experience gained is shown in a brighter color. "},
+
+{"op":"replace","path":"/menu/sub/options/sub/dialogs/sub/GAMEPADAnyKey/entry/en_US","value":"Press any valid button or {i:act.menu} to cancel!"},
+
+{"op":"add","path":"/menu/sub/options/sub/tabs/sub/titles/sub/ALYXIA","value":{"entry":{"en_US":"Alyxia Test","langID":-1}}}
+
+]

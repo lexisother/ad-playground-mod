@@ -1,0 +1,9 @@
+[
+
+{"op":"remove","path":"/gamepad-index"},
+
+{"op":"add","path":"/modloader-test","value":{"debug":false,"description":{"en_US":"Test modloader setting","langID":-1},"hidden":false,"label":{"en_US":"Test Option 1","langID":-1},"local":true,"type":{"type":"CHECKBOX"},"category":"MODLOADER"}},
+
+{"op":"add","path":"/modloader-test-2","value":{"debug":false,"description":{"en_US":"Test modloader setting 2","langID":-1},"hidden":false,"label":{"en_US":"Test Option 2","langID":-1},"local":true,"type":{"type":"CHECKBOX"},"category":"MODLOADER"}}
+
+]
